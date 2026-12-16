@@ -18,7 +18,7 @@ export const siteConfig = {
   role: "Personal trainer",
   concept: "BX Performance",
   whatsapp: "5512988575454" as string,
-  instagram: "" as string,
+  instagram: "https://www.instagram.com/bruno.xpersonal/" as string,
   email: "" as string,
   address: "" as string,
   cref: "" as string,
@@ -31,6 +31,12 @@ export const siteConfig = {
   bio: "Cada pessoa possui objetivos, desafios e necessidades diferentes. O treinamento personalizado busca respeitar sua individualidade e construir uma evolução consistente.",
   heroImage: "/images/bruno-xavier.png",
   aboutImage: "/images/bruno-xavier.png",
+  trainingGallery: [
+    { image: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1400&q=88", alt: "Pessoa realizando levantamento com barra em uma academia", label: "Força / técnica" },
+    { image: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=88", alt: "Pessoa treinando com foco e intensidade", label: "Foco / constância" },
+    { image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=88", alt: "Ambiente de academia preparado para treinamento", label: "Ambiente / movimento" },
+    { image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1400&q=88", alt: "Pessoa realizando exercício de força com orientação", label: "Controle / evolução" }
+  ],
   services: [
     { title: "Personal trainer presencial", description: "Treinamento individualizado e acompanhamento profissional.", tag: "01", active: true },
     { title: "Consultoria online", description: "Planejamento de treinos e acompanhamento a distância.", tag: "02", active: true },

@@ -27,6 +27,15 @@ function Eyebrow({ children }: { children: React.ReactNode }) {
   return <p className="eyebrow"><span className="eyebrow-line" />{children}</p>;
 }
 
+function TrainingGallery() {
+  return <section className="training-gallery section-light section-pad" aria-labelledby="training-gallery-title">
+    <div className="section-kicker"><span>02</span><span>Treino em movimento</span></div>
+    <div className="training-gallery-head"><h2 id="training-gallery-title">Técnica,<br /><span>foco e constância.</span></h2><p>Treinar bem é unir intenção e consistência. Cada sessão é construída para fazer sentido no seu momento.</p></div>
+    <div className="training-gallery-grid">{siteConfig.trainingGallery.map((item, index) => <figure className={`training-shot training-shot-${index + 1}`} key={item.image}><div className="training-shot-image" style={{ backgroundImage: `url(${item.image})` }} role="img" aria-label={item.alt} /><figcaption><span>{item.label}</span><strong>BX / performance</strong></figcaption></figure>)}</div>
+    <p className="gallery-note">Imagens ilustrativas de treinamento. Depoimentos e resultados de alunos serão publicados somente com autorização.</p>
+  </section>;
+}
+
 export default function Home() {
   const root = useRef<HTMLDivElement>(null);
   const [loading, setLoading] = useState(true);
@@ -113,7 +122,11 @@ export default function Home() {
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
-    const text = `Olá, Bruno! Meu nome é ${data.get("name")}. Quero saber mais sobre ${data.get("goal")} na modalidade ${data.get("mode")}. ${data.get("message") || ""}`;
+    if (!data.get("goal") || !data.get("mode")) {
+      setFormMessage("Selecione seu objetivo e a modalidade para continuar.");
+      return;
+    }
+    const text = `Olá, Bruno! Meu nome é ${data.get("name")}. Meu WhatsApp é ${data.get("phone")}. Quero saber mais sobre ${data.get("goal")} na modalidade ${data.get("mode")}. ${data.get("message") || ""}`;
     if (siteConfig.whatsapp) window.open(whatsappLink(text), "_blank", "noopener,noreferrer");
     else setFormMessage("O WhatsApp ainda não foi configurado. Adicione o número em src/config/site-config.ts.");
   };
@@ -145,6 +158,8 @@ export default function Home() {
           <div className="hero-visual"><div className="hero-visual-label"><span>01</span><span>BX / performance</span></div><div className="hero-image-wrap"><div className="hero-image" style={{ backgroundImage: `url(${siteConfig.heroImage})` }} role="img" aria-label="Bruno Xavier, personal trainer" /><div className="hero-image-note">Bruno Xavier<br />BX Performance</div></div><div className="hero-line hero-line-one" /><div className="hero-line hero-line-two" /></div>
           <div className="hero-footer"><span>São Paulo, BR</span><span className="scroll-cue"><span className="scroll-cue-line" /> Scroll para explorar</span></div>
         </section>
+
+        <TrainingGallery />
 
         <div className="marquee" aria-label="Disciplina, foco, performance, evolução e constância"><div className="marquee-track"><span>Disciplina</span><i>✦</i><strong>Foco</strong><i>✦</i><span>Performance</span><i>✦</i><strong>Evolução</strong><i>✦</i><span>Constância</span><i>✦</i><span>Disciplina</span><i>✦</i><strong>Foco</strong><i>✦</i></div></div>
 
