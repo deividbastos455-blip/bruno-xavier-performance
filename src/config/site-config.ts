@@ -28,7 +28,14 @@ export const siteConfig = {
     country: "Brasil",
     areaServed: "Taubaté e região"
   },
-  bio: "Cada pessoa possui objetivos, desafios e necessidades diferentes. O treinamento personalizado busca respeitar sua individualidade e construir uma evolução consistente.",
+  bio: "Sou Bruno Xavier, Personal Trainer, apaixonado por transformar vidas por meio do exercício físico. Acredito que o treinamento vai muito além da estética: é uma ferramenta poderosa para conquistar saúde, qualidade de vida, confiança e superar limites.",
+  aboutParagraphs: [
+    "Meu trabalho é baseado em conhecimento técnico, planejamento individualizado e acompanhamento próximo, respeitando a individualidade, os objetivos e as necessidades de cada aluno.",
+    "Atuo com foco em emagrecimento, hipertrofia, melhora da performance e saúde musculoesquelética, desenvolvendo estratégias de treinamento que buscam resultados consistentes, seguros e sustentáveis.",
+    "Acredito que cada pessoa possui uma história, um objetivo e desafios diferentes. Por isso, meu compromisso é oferecer um acompanhamento que vai além de simplesmente prescrever exercícios: quero ajudar cada aluno a construir uma rotina mais saudável e desenvolver sua melhor versão.",
+    "Como cristão, carrego comigo o princípio de que cuidar do corpo também é uma forma de valorizar a vida que Deus nos deu. Minha fé e minha profissão caminham juntas, tendo como base a disciplina, o propósito e a dedicação.",
+    "Meu propósito é transformar vidas através do movimento, mostrando que com orientação, constância e determinação, é possível ir muito além do que imaginamos."
+  ],
   heroImage: "/images/bruno-xavier.png",
   aboutImage: "/images/bruno-xavier.png",
   trainingGallery: [

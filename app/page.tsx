@@ -119,6 +119,14 @@ export default function Home() {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   };
 
+  const openWhatsApp = (message: string) => {
+    if (!siteConfig.whatsapp) {
+      scrollTo("contato");
+      return;
+    }
+    window.open(whatsappLink(message), "_blank", "noopener,noreferrer");
+  };
+
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
@@ -139,10 +147,10 @@ export default function Home() {
 
       <header className={`site-header ${menuOpen ? "is-open" : ""}`}>
         <button className="brand" onClick={() => scrollTo("inicio")} aria-label="Voltar ao início"><LogoMark /><span>BRUNO<br /><em>XAVIER</em></span></button>
-        <nav className="desktop-nav" aria-label="Navegação principal">{navItems.map(([label, id]) => <button key={id} onClick={() => scrollTo(id)}>{label}</button>)}</nav>
-        <button className="header-cta magnetic" data-magnetic onClick={() => scrollTo("contato")}>Quero treinar <ArrowUpRight size={16} /></button>
+        <nav className="desktop-nav" aria-label="Navegação principal">{navItems.map(([label, id]) => <button key={id} onClick={() => id === "contato" ? openWhatsApp("Olá, Bruno! Quero entrar em contato e saber mais sobre os treinamentos.") : scrollTo(id)}>{label}</button>)}</nav>
+        <button className="header-cta magnetic" data-magnetic onClick={() => openWhatsApp("Olá, Bruno! Quero treinar e gostaria de saber mais sobre os planos.")}>Quero treinar <ArrowUpRight size={16} /></button>
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}>{menuOpen ? <X /> : <Menu />}</button>
-        <div className="mobile-nav">{navItems.map(([label, id]) => <button key={id} onClick={() => scrollTo(id)}>{label}<ArrowUpRight size={16} /></button>)}</div>
+        <div className="mobile-nav">{navItems.map(([label, id]) => <button key={id} onClick={() => id === "contato" ? openWhatsApp("Olá, Bruno! Quero entrar em contato e saber mais sobre os treinamentos.") : scrollTo(id)}>{label}<ArrowUpRight size={16} /></button>)}</div>
       </header>
 
       <main>
@@ -153,7 +161,7 @@ export default function Home() {
             <Eyebrow>Treinamento inteligente / 2025</Eyebrow>
             <h1><span>Supere</span><span>seus</span><span className="accent">limites.</span></h1>
             <p className="hero-description">Personal trainer em Taubaté, SP. Treinamento inteligente, acompanhamento personalizado e evolução construída com estratégia, disciplina e constância.</p>
-            <div className="hero-actions"><button className="button button-primary magnetic" data-magnetic onClick={() => scrollTo("contato")}>Quero começar <ArrowUpRight size={18} /></button><button className="text-link" onClick={() => scrollTo("metodologia")}>Conheça minha metodologia <ArrowDown size={17} /></button></div>
+            <div className="hero-actions"><button className="button button-primary magnetic" data-magnetic onClick={() => openWhatsApp("Olá, Bruno! Quero começar meu treinamento e gostaria de saber mais.")}>Quero começar <ArrowUpRight size={18} /></button><button className="text-link" onClick={() => scrollTo("metodologia")}>Conheça minha metodologia <ArrowDown size={17} /></button></div>
           </div>
           <div className="hero-visual"><div className="hero-visual-label"><span>01</span><span>BX / performance</span></div><div className="hero-image-wrap"><div className="hero-image" style={{ backgroundImage: `url(${siteConfig.heroImage})` }} role="img" aria-label="Bruno Xavier, personal trainer" /><div className="hero-image-note">Bruno Xavier<br />BX Performance</div></div><div className="hero-line hero-line-one" /><div className="hero-line hero-line-two" /></div>
           <div className="hero-footer"><span>São Paulo, BR</span><span className="scroll-cue"><span className="scroll-cue-line" /> Scroll para explorar</span></div>
@@ -167,7 +175,7 @@ export default function Home() {
           <div className="section-kicker"><span>02</span><span>Sobre Bruno Xavier</span></div>
           <div className="about-layout reveal-group">
             <div className="about-heading reveal"><Eyebrow>O treino é o meio</Eyebrow><h2>Mais do que treinar.<br /><span>Evoluir.</span></h2></div>
-            <div className="about-body reveal"><p className="lead">{siteConfig.bio}</p><p className="muted">A estratégia certa respeita o ponto de partida e cria clareza para o próximo passo. Cada sessão é uma decisão a favor da sua melhor versão.</p><button className="circle-link" onClick={() => scrollTo("metodologia")} aria-label="Conheça a metodologia"><ArrowDown size={20} /></button></div>
+            <div className="about-body reveal"><p className="lead">{siteConfig.bio}</p>{siteConfig.aboutParagraphs.map((paragraph) => <p className="muted" key={paragraph}>{paragraph}</p>)}<button className="circle-link" onClick={() => scrollTo("metodologia")} aria-label="Conheça a metodologia"><ArrowDown size={20} /></button></div>
             <div className="about-photo reveal"><div className="about-image" style={{ backgroundImage: `url(${siteConfig.aboutImage})` }} role="img" aria-label="Bruno Xavier em retrato" /><span className="photo-caption">BX / movimento<br />Bruno Xavier</span></div>
             <div className="about-aside reveal"><LogoMark /><div className="aside-rule" /><p>O corpo muda quando a intenção encontra consistência.</p><span className="aside-index">02—04</span></div>
           </div>
