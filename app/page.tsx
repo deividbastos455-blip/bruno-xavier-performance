@@ -139,7 +139,7 @@ export default function Home() {
           <div className="hero-copy section-pad">
             <Eyebrow>Treinamento inteligente / 2025</Eyebrow>
             <h1><span>Supere</span><span>seus</span><span className="accent">limites.</span></h1>
-            <p className="hero-description">Treinamento inteligente, acompanhamento personalizado e evolução construída com estratégia, disciplina e constância.</p>
+            <p className="hero-description">Personal trainer em Taubaté, SP. Treinamento inteligente, acompanhamento personalizado e evolução construída com estratégia, disciplina e constância.</p>
             <div className="hero-actions"><button className="button button-primary magnetic" data-magnetic onClick={() => scrollTo("contato")}>Quero começar <ArrowUpRight size={18} /></button><button className="text-link" onClick={() => scrollTo("metodologia")}>Conheça minha metodologia <ArrowDown size={17} /></button></div>
           </div>
           <div className="hero-visual"><div className="hero-visual-label"><span>01</span><span>BX / performance</span></div><div className="hero-image-wrap"><div className="hero-image" style={{ backgroundImage: `url(${siteConfig.heroImage})` }} role="img" aria-label="Bruno Xavier, personal trainer" /><div className="hero-image-note">Bruno Xavier<br />BX Performance</div></div><div className="hero-line hero-line-one" /><div className="hero-line hero-line-two" /></div>

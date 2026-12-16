@@ -22,6 +22,12 @@ export const siteConfig = {
   email: "" as string,
   address: "" as string,
   cref: "" as string,
+  location: {
+    city: "Taubaté",
+    region: "SP",
+    country: "Brasil",
+    areaServed: "Taubaté e região"
+  },
   bio: "Cada pessoa possui objetivos, desafios e necessidades diferentes. O treinamento personalizado busca respeitar sua individualidade e construir uma evolução consistente.",
   heroImage: "/images/bruno-xavier.png",
   aboutImage: "/images/bruno-xavier.png",
@@ -48,7 +54,8 @@ export const siteConfig = {
   ],
   seo: {
     title: "Bruno Xavier | Personal Trainer",
-    description: "Treinamento inteligente, acompanhamento personalizado e evolução construída com estratégia, disciplina e constância."
+    description: "Personal trainer em Taubaté, SP. Treinamento inteligente, acompanhamento personalizado e evolução construída com estratégia, disciplina e constância.",
+    keywords: ["personal trainer em Taubaté", "personal trainer Taubaté SP", "treino personalizado Taubaté", "consultoria online de treino", "hipertrofia Taubaté", "emagrecimento Taubaté"]
   }
 } as const;
 
