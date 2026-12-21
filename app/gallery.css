@@ -36,9 +36,12 @@
 .testimonials-grid { display: grid; grid-template-columns: 1.12fr .88fr; gap: 18px; margin-top: 60px; }
 .testimonial-card { display: grid; grid-template-columns: minmax(180px, .72fr) 1fr; min-height: 430px; background: #e8ecf2; border: 1px solid var(--light-line); }
 .testimonial-card-1 { grid-row: span 2; grid-template-columns: 1fr; }
-.testimonial-photo-wrap { position: relative; min-height: 100%; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #dce2ea; }
+.testimonial-photo-wrap { position: relative; min-height: 100%; overflow: hidden; display: flex; align-items: center; justify-content: center; background: linear-gradient(145deg, #dce2ea 0%, #cbd5e2 100%); }
+.testimonial-photo-wrap::after { position: absolute; inset: 0; content: ""; pointer-events: none; background: linear-gradient(145deg, rgba(0, 82, 204, .14), transparent 42%, rgba(4, 12, 24, .18)); mix-blend-mode: multiply; opacity: .55; transition: opacity .35s ease; }
 .testimonial-card-1 .testimonial-photo-wrap { height: 390px; min-height: 0; }
-.testimonial-photo { display: block; object-fit: contain; object-position: center; filter: grayscale(.12) contrast(1.02); }
+.testimonial-photo { display: block; object-fit: contain; object-position: center; filter: grayscale(.12) contrast(1.02); transition: transform .5s cubic-bezier(.2,.7,.2,1), filter .35s ease; }
+.testimonial-card:hover .testimonial-photo { transform: scale(1.035); filter: grayscale(0) contrast(1.05) saturate(1.04); }
+.testimonial-card:hover .testimonial-photo-wrap::after { opacity: .25; }
 .testimonial-copy { display: flex; flex-direction: column; padding: 25px 26px 23px; }
 .testimonial-label { color: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .testimonial-card blockquote { margin: 20px 0 24px; color: var(--ink); font: 500 clamp(18px, 1.8vw, 26px)/1.22 'Barlow Condensed', Impact, sans-serif; white-space: pre-line; }
