@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 import { ArrowDown, ArrowUpRight, Check, ChevronDown, Instagram, Menu, MessageCircle, MoveUpRight, Play, X } from "lucide-react";
+import Image from "next/image";
 import { enabledServices, siteConfig, whatsappLink } from "@/src/config/site-config";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -49,7 +50,7 @@ function Testimonials() {
   return <section className="testimonials section-light section-pad" id="depoimentos" aria-labelledby="testimonials-title">
     <div className="section-kicker"><span>07</span><span>Depoimentos de alunos</span></div>
     <div className="testimonials-head"><div><h2 id="testimonials-title">Evolução que<br /><span>também se sente.</span></h2></div><p>O acompanhamento é feito de perto, com estratégia, incentivo e respeito pelo processo de cada aluno.</p></div>
-    <div className="testimonials-grid">{siteConfig.testimonials.map((testimonial, index) => <article className={`testimonial-card testimonial-card-${index + 1}`} key={testimonial.label}><div className="testimonial-photo-wrap"><img className="testimonial-photo" src={testimonial.image} alt={testimonial.alt} loading="lazy" /></div><div className="testimonial-copy"><span className="testimonial-label">{testimonial.label}</span><blockquote>{testimonial.quote}</blockquote><a className="testimonial-link" href={whatsappLink("Olá, Bruno! Quero conhecer o acompanhamento personalizado.")} target="_blank" rel="noreferrer">Quero viver minha evolução <ArrowUpRight size={16} /></a></div></article>)}</div>
+    <div className="testimonials-grid">{siteConfig.testimonials.map((testimonial, index) => <article className={`testimonial-card testimonial-card-${index + 1}`} key={testimonial.label}><div className="testimonial-photo-wrap"><Image className="testimonial-photo" src={testimonial.image} alt={testimonial.alt} fill sizes="(max-width: 540px) 100vw, (max-width: 900px) 100vw, 45vw" quality={90} /></div><div className="testimonial-copy"><span className="testimonial-label">{testimonial.label}</span><blockquote>{testimonial.quote}</blockquote><a className="testimonial-link" href={whatsappLink("Olá, Bruno! Quero conhecer o acompanhamento personalizado.")} target="_blank" rel="noreferrer">Quero viver minha evolução <ArrowUpRight size={16} /></a></div></article>)}</div>
   </section>;
 }
 
