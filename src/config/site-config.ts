@@ -88,8 +88,8 @@ export const siteConfig = {
     {
       image: "/images/depoimento-juliana.png",
       alt: "Aluna participando de uma corrida ao ar livre",
-      quote: "Registro de treino e performance ao ar livre.",
-      label: "Registro visual / performance"
+      quote: "Bruno, excelente profissional! Educado e muito atencioso em relação à postura e à forma correta de fazer os exercícios. Treino com ele há 3 meses e sinto as melhoras no meu físico e na disposição do dia a dia. Vencer a preguiça e não desistir do processo diário de treino é necessário para um futuro com mais qualidade e saúde.",
+      label: "Aluna / evolução e disposição"
     },
     {
       image: "/images/depoimento-aluna-4.png",
