@@ -44,6 +44,72 @@ export const siteConfig = {
     { image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=88", alt: "Ambiente de academia preparado para treinamento", label: "Ambiente / movimento" },
     { image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1400&q=88", alt: "Pessoa realizando exercício de força com orientação", label: "Controle / evolução" }
   ],
+  pricePosters: [
+    { image: "/images/consultoria-online-valores.png", alt: "Tabela de valores da consultoria online Bruno Xavier", title: "Consultoria online", message: "Olá, Bruno! Quero saber mais sobre a consultoria online e os planos." },
+    { image: "/images/tabela-valores-presencial.png", alt: "Tabela de valores do personal trainer presencial Bruno Xavier", title: "Personal presencial", message: "Olá, Bruno! Quero saber mais sobre os planos presenciais." }
+  ],
+  testimonials: [
+    {
+      image: "/images/depoimento-aluna-1.png",
+      alt: "Registro de evolução de uma aluna em dois momentos do treinamento",
+      quote: "Minha trajetória com Bruno começou através do olhar atento dele como profissional, que enxergou em mim um potencial que, muitas vezes, nem eu mesma conseguia enxergar. Ele acreditou em mim, confiou na minha capacidade e me incentivou a ir além, mesmo nos dias em que as reclamações eram maiores que a vontade de treinar! 😂\n\nO Bruno é um profissional maravilhoso, dedicado e que realmente se importa com a evolução dos seus alunos. Mesmo com a consultoria online, está sempre presente, acompanhando, orientando, cobrando quando necessário e incentivando a continuar.\n\nCom ele, aprendi que o processo exige constância, paciência e, principalmente, acreditar que somos capazes de chegar mais longe. Sou muito grata por todo incentivo e confiança. Que venham ainda mais conquistas, evolução e muitos treinos pela frente! ❤️💪🏻",
+      label: "Aluna / consultoria online"
+    },
+    {
+      image: "/images/depoimento-aluna-2.png",
+      alt: "Aluna mostrando sua evolução no acompanhamento de treinamento",
+      quote: "Um ótimo profissional, super competente, se preocupa com os alunos durante os exercícios, estimula e auxilia para cada tipo de pessoa e de idade. Super feliz com a evolução de cada dia.",
+      label: "Aluna / evolução diária"
+    },
+    {
+      image: "/images/depoimento-aluna-3.png",
+      alt: "Aluna sorrindo após uma sessão de treinamento",
+      quote: "Amigo, você é um ótimo profissional. Indico de olhos fechados para todo mundo. Você sabe e entende exatamente o que preciso para melhorar meu corpo e, quando estou com alguma dificuldade em algum exercício, você muda para ficar mais prático e fácil para mim. Tenho muito orgulho do profissional que você está se tornando.",
+      label: "Aluna / acompanhamento personalizado"
+    },
+    {
+      image: "/images/depoimento-claudia.png",
+      alt: "Aluna sorrindo em um depoimento sobre o acompanhamento do Bruno",
+      quote: "Falar do Bruno como personal é fácil! Profissional competente, dedicado e sempre atento às necessidades dos alunos. Super recomendo!",
+      label: "Claudia Cardoso / aluna"
+    },
+    {
+      image: "/images/depoimento-musculacao.png",
+      alt: "Aluna realizando exercício de musculação em uma máquina",
+      quote: "Bruno, boa noite!!! Suas aulas são de muita qualidade, você é um profissional de primeira. Minha experiência é a melhor possível, você é muito dedicado no que faz.",
+      label: "Aluna / musculação"
+    },
+    {
+      image: "/images/depoimento-aluna-2.png",
+      alt: "Aluna mostrando sua evolução física no acompanhamento",
+      quote: "Quero deixar aqui meu agradecimento especial ao personal Bruno, com quem estou fazendo musculação há quatro meses e, desde então, só tenho colhido resultados positivos.\n\nBruno, agradeço imensamente pelo seu profissionalismo, dedicação, atenção e, principalmente, pela consciência e responsabilidade com que conduz cada exercício, respeitando minhas limitações e cuidando de cada detalhe.\n\nMinha condição física exige muito cuidado: tenho seis hérnias na coluna, sendo três na cervical e três na lombar, além de osteoporose na região lombar e condromalácia bilateral em grau avançado.\n\nDiante de tantas limitações, encontrar um profissional que trabalha com conhecimento, responsabilidade e dedicação faz toda a diferença. Hoje posso dizer que ganhei qualidade de vida: as dores nos joelhos desapareceram, minha coluna vem se fortalecendo a cada dia e sinto meu corpo inteiro mais forte e preparado.\n\nMais do que musculação, você está me ajudando a conquistar saúde, confiança, autonomia e bem-estar. Muito obrigada por acreditar no meu potencial, respeitar meus limites e me conduzir com tanta competência nessa jornada! ❤️",
+      label: "Aluna / qualidade de vida"
+    },
+    {
+      image: "/images/depoimento-juliana.png",
+      alt: "Aluna participando de uma corrida ao ar livre",
+      quote: "Registro de treino e performance ao ar livre.",
+      label: "Registro visual / performance"
+    },
+    {
+      image: "/images/depoimento-aluna-4.png",
+      alt: "Aluna sorrindo em um depoimento sobre o acompanhamento personalizado",
+      quote: "Olá Bruno, tudo bem? Eu nunca havia treinado com um personal de forma personalizada. Quando tive a oportunidade de ser acompanhada por você, me senti bem tranquila, pois tinha certeza de que estava realizando os exercícios de forma correta, principalmente pelo fato de ter algumas restrições por conta da cirurgia do meu ombro e dores nos joelhos.\n\nMinha experiência durante os treinos foi muito proveitosa. Precisei parar, mas tenho vontade de retornar quando for possível. Você é um excelente profissional, muito dedicado e focado naquilo que faz. Muito obrigada por tudo: ganhei não só um personal, mas um grande amigo! 😘",
+      label: "Aluna / acompanhamento personalizado"
+    },
+    {
+      image: "/images/depoimento-aluna-5.png",
+      alt: "Aluna celebrando sua evolução após seguir os treinos do Bruno",
+      quote: "Brunão, queria agradecer por todo esse tempo de acompanhamento, dedicação e paciência comigo! KKKKK. Nunca vou esquecer daquele treino de quadríceps que você passou e que me deixou tão acabada que eu andei depois e caí!\n\nMas brincadeiras à parte, desde que comecei a seguir seus treinos, minha evolução foi absurda. Meus quadríceps praticamente dobraram de tamanho! Sou muito grata por todo o seu trabalho, por sempre me incentivar a dar o meu melhor e por ser um profissional tão respeitoso, cuidadoso e atencioso.\n\nVocê fez muita diferença na minha evolução e tornou essa caminhada muito mais leve e motivadora. Obrigada por tudo, Bruno! Você é um profissional incrível e merece muito.",
+      label: "Aluna / evolução com treino"
+    },
+    {
+      image: "/images/depoimento-aluna-6.png",
+      alt: "Aluna treinando em uma máquina com acompanhamento do Bruno",
+      quote: "Estou gostando muito das aulas do Bruno. Um profissional dedicado e atento com seus alunos. Observa a postura e o movimento do exercício, corrigindo adequadamente. Meu corpo já está vendo resultados. Parabéns, Bruno, com todo carinho, por atender seus alunos.",
+      label: "Aluna / resultados e cuidado"
+    }
+  ],
   services: [
     { title: "Personal trainer presencial", description: "Treinamento individualizado e acompanhamento profissional.", tag: "01", active: true },
     { title: "Consultoria online", description: "Planejamento de treinos e acompanhamento a distância.", tag: "02", active: true },

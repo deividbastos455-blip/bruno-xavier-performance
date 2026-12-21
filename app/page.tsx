@@ -15,7 +15,8 @@ const navItems = [
   ["Metodologia", "metodologia"],
   ["Serviços", "servicos"],
   ["Resultados", "resultados"],
-  ["Planos", "planos"],
+  ["Depoimentos", "depoimentos"],
+  ["Planos", "valores"],
   ["Contato", "contato"]
 ] as const;
 
@@ -33,6 +34,22 @@ function TrainingGallery() {
     <div className="training-gallery-head"><h2 id="training-gallery-title">Técnica,<br /><span>foco e constância.</span></h2><p>Treinar bem é unir intenção e consistência. Cada sessão é construída para fazer sentido no seu momento.</p></div>
     <div className="training-gallery-grid">{siteConfig.trainingGallery.map((item, index) => <figure className={`training-shot training-shot-${index + 1}`} key={item.image}><div className="training-shot-image" style={{ backgroundImage: `url(${item.image})` }} role="img" aria-label={item.alt} /><figcaption><span>{item.label}</span><strong>BX / performance</strong></figcaption></figure>)}</div>
     <p className="gallery-note">Imagens ilustrativas de treinamento. Depoimentos e resultados de alunos serão publicados somente com autorização.</p>
+  </section>;
+}
+
+function PricePosters() {
+  return <section className="price-posters section-dark section-pad" id="valores" aria-labelledby="price-posters-title">
+    <div className="section-kicker section-kicker-light"><span>06</span><span>Planos e valores</span></div>
+    <div className="price-posters-head"><div><h2 id="price-posters-title">Escolha o plano<br /><span>ideal para você.</span></h2></div><p>Veja as modalidades e fale com o Bruno para encontrar a melhor opção para o seu objetivo.</p></div>
+    <div className="price-posters-grid">{siteConfig.pricePosters.map((poster) => <article className="price-poster" key={poster.image}><img src={poster.image} alt={poster.alt} loading="lazy" /><a className="price-poster-link" href={whatsappLink(poster.message)} target="_blank" rel="noreferrer">Consultar {poster.title} <ArrowUpRight size={17} /></a></article>)}</div>
+  </section>;
+}
+
+function Testimonials() {
+  return <section className="testimonials section-light section-pad" id="depoimentos" aria-labelledby="testimonials-title">
+    <div className="section-kicker"><span>07</span><span>Depoimentos de alunos</span></div>
+    <div className="testimonials-head"><div><h2 id="testimonials-title">Evolução que<br /><span>também se sente.</span></h2></div><p>O acompanhamento é feito de perto, com estratégia, incentivo e respeito pelo processo de cada aluno.</p></div>
+    <div className="testimonials-grid">{siteConfig.testimonials.map((testimonial, index) => <article className={`testimonial-card testimonial-card-${index + 1}`} key={testimonial.label}><div className="testimonial-photo-wrap"><img className="testimonial-photo" src={testimonial.image} alt={testimonial.alt} loading="lazy" /></div><div className="testimonial-copy"><span className="testimonial-label">{testimonial.label}</span><blockquote>{testimonial.quote}</blockquote><a className="testimonial-link" href={whatsappLink("Olá, Bruno! Quero conhecer o acompanhamento personalizado.")} target="_blank" rel="noreferrer">Quero viver minha evolução <ArrowUpRight size={16} /></a></div></article>)}</div>
   </section>;
 }
 
@@ -168,6 +185,10 @@ export default function Home() {
         </section>
 
         <TrainingGallery />
+
+        <PricePosters />
+
+        <Testimonials />
 
         <div className="marquee" aria-label="Disciplina, foco, performance, evolução e constância"><div className="marquee-track"><span>Disciplina</span><i>✦</i><strong>Foco</strong><i>✦</i><span>Performance</span><i>✦</i><strong>Evolução</strong><i>✦</i><span>Constância</span><i>✦</i><span>Disciplina</span><i>✦</i><strong>Foco</strong><i>✦</i></div></div>
 
