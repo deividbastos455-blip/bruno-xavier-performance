@@ -74,12 +74,6 @@ export const siteConfig = {
       label: "Claudia Cardoso / aluna"
     },
     {
-      image: "/images/depoimento-musculacao.png",
-      alt: "Aluna realizando exercício de musculação em uma máquina",
-      quote: "Bruno, boa noite!!! Suas aulas são de muita qualidade, você é um profissional de primeira. Minha experiência é a melhor possível, você é muito dedicado no que faz.",
-      label: "Aluna / musculação"
-    },
-    {
       image: "/images/depoimento-qualidade-vida.jpg",
       alt: "Aluna mostrando sua evolução física no acompanhamento",
       quote: "Quero deixar aqui meu agradecimento especial ao personal Bruno, com quem estou fazendo musculação há quatro meses e, desde então, só tenho colhido resultados positivos.\n\nBruno, agradeço imensamente pelo seu profissionalismo, dedicação, atenção e, principalmente, pela consciência e responsabilidade com que conduz cada exercício, respeitando minhas limitações e cuidando de cada detalhe.\n\nMinha condição física exige muito cuidado: tenho seis hérnias na coluna, sendo três na cervical e três na lombar, além de osteoporose na região lombar e condromalácia bilateral em grau avançado.\n\nDiante de tantas limitações, encontrar um profissional que trabalha com conhecimento, responsabilidade e dedicação faz toda a diferença.\n\nHoje posso dizer que ganhei qualidade de vida! As dores nos joelhos desapareceram, minha coluna vem se fortalecendo a cada dia e sinto meu corpo inteiro mais forte e preparado.\n\nMais do que musculação, você está me ajudando a conquistar saúde, confiança, autonomia e bem-estar.\n\nBruno, muito obrigada por acreditar no meu potencial, respeitar meus limites e me conduzir com tanta competência nessa jornada.\n\nMais do que fortalecer músculos, você está me ajudando a fortalecer minha qualidade de vida!\n\nMinha gratidão e reconhecimento pelo excelente profissional que você é! ❤️",
